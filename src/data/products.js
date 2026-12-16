@@ -1,0 +1,405 @@
+export const FALLBACK_IMAGE =
+  "data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='480' viewBox='0 0 400 480'%3E%3Crect width='400' height='480' fill='%23F4F3F1'/%3E%3Crect x='24' y='24' width='352' height='432' fill='none' stroke='%23D6D3CE' stroke-width='1'/%3E%3Ctext x='200' y='232' text-anchor='middle' font-family='Georgia, serif' font-size='24' letter-spacing='6' fill='%2318181B'%3EHALVOR%3C/text%3E%3Ctext x='200' y='262' text-anchor='middle' font-family='sans-serif' font-size='11' letter-spacing='3' fill='%2371717A'%3EGAMBAR TIDAK TERSEDIA%3C/text%3E%3C/svg%3E";
+
+export const HERO_IMAGE = './images/halvor/HALVOR_Full_Collection.png';
+
+export const CATEGORIES = [
+  {
+    id: 'floral-fruity',
+    slug: 'floral-fruity',
+    name: 'Floral & Fruity',
+    description: 'Aroma manis segar bernuansa bunga, buah tropis, dan sentuhan musk lembut.',
+  },
+  {
+    id: 'fresh-citrus',
+    slug: 'fresh-citrus',
+    name: 'Fresh & Citrus',
+    description: 'Komposisi ringan, jernih, dan menyegarkan untuk aktivitas sehari-hari di iklim tropis.',
+  },
+  {
+    id: 'woody-aromatic',
+    slug: 'woody-aromatic',
+    name: 'Woody & Aromatic',
+    description: 'Karakter kayu hangat, herbal, dan hijau yang tenang serta berwibawa.',
+  },
+  {
+    id: 'amber-sweet',
+    slug: 'amber-sweet',
+    name: 'Amber & Extrait',
+    description: 'Aroma intens berdaya tahan tinggi dengan nuansa amber, rempah, dan vanilla mewah.',
+  },
+];
+
+export const BRANDS = [
+  {
+    name: 'HALVOR',
+    slug: 'HALVOR',
+    tagline: 'Signature house collection crafting minimalist modern fragrances: Fresh, Bloom, and Noir.',
+  },
+  {
+    name: 'Mykonos',
+    slug: 'Mykonos',
+    tagline: 'Playful modern Indonesian fine fragrance house with crisp botanical and gourmand accords.',
+  },
+  {
+    name: 'HMNS',
+    slug: 'HMNS',
+    tagline: 'Contemporary Jakarta perfumery crafting iconic everyday signatures made for local climate.',
+  },
+  {
+    name: 'Saff & Co.',
+    slug: 'Saff & Co.',
+    tagline: 'Bold Extrait de Parfum creations designed for long-lasting elegance and presence.',
+  },
+  {
+    name: 'Kahf',
+    slug: 'Kahf',
+    tagline: 'Clean, refreshing woody and aquatic scents tailored for daily confidence.',
+  },
+];
+
+export const PRODUCTS = [
+  {
+    id: 101,
+    sku: 'HLV-FRS-050',
+    name: 'HALVOR FRESH',
+    slug: 'halvor-fresh',
+    brand: 'HALVOR',
+    origin: 'HALVOR Signature House',
+    category_slug: 'fresh-citrus',
+    category: { name: 'Fresh & Citrus', slug: 'fresh-citrus' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 50,
+    price: 329000,
+    stock: 40,
+    scent_character: 'Crisp Bergamot Marine White Tea',
+    intensity: 'Moderate',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url: './images/halvor/HALVOR_Fresh_50ml.png',
+    description:
+      'Varian utama HALVOR bernuansa bersih dan sejuk. Membuka dengan kilau Calabrian bergamot dan yuzu segar, berpadu lembut dengan daun teh putih serta dasar cedarwood dan white musk yang jernih untuk aktivitas sepanjang hari.',
+    product_notes: [
+      { id: 1001, note_layer: 'top', fragrance_note: { name: 'Calabrian Bergamot' } },
+      { id: 1002, note_layer: 'top', fragrance_note: { name: 'Yuzu Zest' } },
+      { id: 1003, note_layer: 'middle', fragrance_note: { name: 'White Tea' } },
+      { id: 1004, note_layer: 'middle', fragrance_note: { name: 'Sea Breeze' } },
+      { id: 1005, note_layer: 'base', fragrance_note: { name: 'White Musk' } },
+      { id: 1006, note_layer: 'base', fragrance_note: { name: 'Cedarwood' } },
+    ],
+  },
+  {
+    id: 102,
+    sku: 'HLV-BLM-050',
+    name: 'HALVOR BLOOM',
+    slug: 'halvor-bloom',
+    brand: 'HALVOR',
+    origin: 'HALVOR Signature House',
+    category_slug: 'floral-fruity',
+    category: { name: 'Floral & Fruity', slug: 'floral-fruity' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 50,
+    price: 349000,
+    stock: 35,
+    scent_character: 'Luminous Rose Peony Soft Musk',
+    intensity: 'Moderate',
+    gender_target: 'Feminine',
+    is_featured: true,
+    image_url: './images/halvor/HALVOR_Bloom_50ml.png',
+    description:
+      'Interpretasi floral modern dari HALVOR yang lembut namun berkarakter. Memadukan neroli dan pir segar di awal, mawar Damask serta peony di inti, lalu ditutup hangat dengan cendana dan skin musk halus.',
+    product_notes: [
+      { id: 1011, note_layer: 'top', fragrance_note: { name: 'Neroli Blossom' } },
+      { id: 1012, note_layer: 'top', fragrance_note: { name: 'Pink Pepper' } },
+      { id: 1013, note_layer: 'middle', fragrance_note: { name: 'Damask Rose' } },
+      { id: 1014, note_layer: 'middle', fragrance_note: { name: 'Peony' } },
+      { id: 1015, note_layer: 'base', fragrance_note: { name: 'Sandalwood' } },
+      { id: 1016, note_layer: 'base', fragrance_note: { name: 'White Musk' } },
+    ],
+  },
+  {
+    id: 103,
+    sku: 'HLV-NOI-050',
+    name: 'HALVOR NOIR',
+    slug: 'halvor-noir',
+    brand: 'HALVOR',
+    origin: 'HALVOR Signature House',
+    category_slug: 'woody-aromatic',
+    category: { name: 'Woody & Aromatic', slug: 'woody-aromatic' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 50,
+    price: 379000,
+    stock: 30,
+    scent_character: 'Dark Woody Cardamom Amber',
+    intensity: 'Strong',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url: './images/halvor/HALVOR_Noir_50ml.png',
+    description:
+      'Signature gelap dan elegan dari HALVOR. Kapulaga aromatik dan bergamot membuka jalan menuju lavender Perancis dan orris, berlabuh pada kayu cedar Atlas, vetiver, serta golden amber yang berwibawa.',
+    product_notes: [
+      { id: 1021, note_layer: 'top', fragrance_note: { name: 'Cardamom' } },
+      { id: 1022, note_layer: 'top', fragrance_note: { name: 'Bergamot' } },
+      { id: 1023, note_layer: 'middle', fragrance_note: { name: 'French Lavender' } },
+      { id: 1024, note_layer: 'middle', fragrance_note: { name: 'Orris' } },
+      { id: 1025, note_layer: 'base', fragrance_note: { name: 'Atlas Cedarwood' } },
+      { id: 1026, note_layer: 'base', fragrance_note: { name: 'Golden Amber' } },
+    ],
+  },
+  {
+    id: 104,
+    sku: 'HLV-SET-150',
+    name: 'HALVOR FULL COLLECTION (TRIO SET)',
+    slug: 'halvor-full-collection',
+    brand: 'HALVOR',
+    origin: 'HALVOR Signature House',
+    category_slug: 'amber-sweet',
+    category: { name: 'Amber & Extrait', slug: 'amber-sweet' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 150,
+    price: 949000,
+    stock: 15,
+    scent_character: 'Fresh · Bloom · Noir Complete Set',
+    intensity: 'Strong',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url: './images/halvor/HALVOR_Full_Collection.png',
+    description:
+      'Paket lengkap koleksi utama HALVOR berisi 3 botol Eau de Parfum 50 ml: HALVOR FRESH untuk kesegaran siang, HALVOR BLOOM untuk keanggunan floral, dan HALVOR NOIR untuk karakter malam yang tegas.',
+    product_notes: [
+      { id: 1031, note_layer: 'top', fragrance_note: { name: 'Bergamot & Neroli' } },
+      { id: 1032, note_layer: 'middle', fragrance_note: { name: 'White Tea, Rose & Lavender' } },
+      { id: 1033, note_layer: 'base', fragrance_note: { name: 'Cedarwood, Amber & Musk' } },
+    ],
+  },
+  {
+    id: 1,
+    sku: 'MYK-PNK-001',
+    name: 'MYKONOS PINK BEACH',
+    slug: 'mykonos-pink-beach',
+    brand: 'Mykonos',
+    origin: 'Lokal Indonesia',
+    category_slug: 'floral-fruity',
+    category: { name: 'Floral & Fruity', slug: 'floral-fruity' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 50,
+    price: 189000,
+    stock: 28,
+    scent_character: 'Fruity Floral Soft Musk',
+    intensity: 'Moderate',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url:
+      'https://officialmykonos.com/cdn/shop/files/pinkbeach50mlsku2_4.png?v=1775108554&width=1240',
+    description:
+      'Aroma ceria dan bersih yang terinspirasi dari suasana pantai tropis. Memadukan manis buah merah muda segar, sentuhan bunga lembut, serta dasar musk halus yang nyaman dipakai sepanjang hari.',
+    product_notes: [
+      { id: 101, note_layer: 'top', fragrance_note: { name: 'Red Berries' } },
+      { id: 102, note_layer: 'top', fragrance_note: { name: 'Pink Grapefruit' } },
+      { id: 103, note_layer: 'middle', fragrance_note: { name: 'Peony' } },
+      { id: 104, note_layer: 'middle', fragrance_note: { name: 'Jasmine' } },
+      { id: 105, note_layer: 'base', fragrance_note: { name: 'White Musk' } },
+      { id: 106, note_layer: 'base', fragrance_note: { name: 'Soft Vanilla' } },
+    ],
+  },
+  {
+    id: 2,
+    sku: 'MYK-SRR-002',
+    name: 'MYKONOS SORRENTO',
+    slug: 'mykonos-sorrento',
+    brand: 'Mykonos',
+    origin: 'Lokal Indonesia',
+    category_slug: 'fresh-citrus',
+    category: { name: 'Fresh & Citrus', slug: 'fresh-citrus' },
+    concentration: 'Extrait de Parfum',
+    volume_ml: 100,
+    price: 299000,
+    stock: 20,
+    scent_character: 'Crisp Citrus Coastal Amber',
+    intensity: 'Strong',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url:
+      'https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/107/MTA-184658219/mykonos_mykonos_-_sorrento_extrait_de_parfum_100ml_full08_rsfzbzh9.webp',
+    description:
+      'Extrait de Parfum bernuansa pesisir Mediterania yang berkilau dan elegan. Membuka dengan kesegaran lemon dan bergamot cerah, mengalir ke aroma bunga putih ringan, dan mengendap hangat pada amber serta kayu bersih.',
+    product_notes: [
+      { id: 201, note_layer: 'top', fragrance_note: { name: 'Amalfi Lemon' } },
+      { id: 202, note_layer: 'top', fragrance_note: { name: 'Bergamot' } },
+      { id: 203, note_layer: 'middle', fragrance_note: { name: 'Orange Blossom' } },
+      { id: 204, note_layer: 'middle', fragrance_note: { name: 'Sea Breeze' } },
+      { id: 205, note_layer: 'base', fragrance_note: { name: 'Ambergris Accord' } },
+      { id: 206, note_layer: 'base', fragrance_note: { name: 'Cedarwood' } },
+    ],
+  },
+  {
+    id: 3,
+    sku: 'HMN-ORG-003',
+    name: 'HMNS ORGSM',
+    slug: 'hmns-orgsm',
+    brand: 'HMNS',
+    origin: 'Lokal Indonesia',
+    category_slug: 'amber-sweet',
+    category: { name: 'Amber & Extrait', slug: 'amber-sweet' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 100,
+    price: 345000,
+    stock: 32,
+    scent_character: 'Sweet Floral Amber Vanilla',
+    intensity: 'Strong',
+    gender_target: 'Feminine',
+    is_featured: true,
+    image_url:
+      'https://madeforhmns.com/cdn/shop/files/O-1_8e4c5b72-2987-4739-96ea-cb94a867665a_2048x.png?v=1739515717',
+    description:
+      'Salah satu parfum lokal paling ikonik dari HMNS. Menghadirkan perpaduan manis apel merah segar, mawar dan melati yang elegan, lalu ditutup hangat dengan amber dan vanilla yang tahan lama.',
+    product_notes: [
+      { id: 301, note_layer: 'top', fragrance_note: { name: 'Red Apple' } },
+      { id: 302, note_layer: 'middle', fragrance_note: { name: 'Rose' } },
+      { id: 303, note_layer: 'middle', fragrance_note: { name: 'Jasmine' } },
+      { id: 304, note_layer: 'middle', fragrance_note: { name: 'Peony' } },
+      { id: 305, note_layer: 'base', fragrance_note: { name: 'Vanilla Beans' } },
+      { id: 306, note_layer: 'base', fragrance_note: { name: 'Amber' } },
+    ],
+  },
+  {
+    id: 4,
+    sku: 'HMN-ALP-004',
+    name: 'HMNS ALPHA',
+    slug: 'hmns-alpha',
+    brand: 'HMNS',
+    origin: 'Lokal Indonesia',
+    category_slug: 'woody-aromatic',
+    category: { name: 'Woody & Aromatic', slug: 'woody-aromatic' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 100,
+    price: 320000,
+    stock: 25,
+    scent_character: 'Citrus Green Tea Woody',
+    intensity: 'Moderate',
+    gender_target: 'Masculine',
+    is_featured: true,
+    image_url:
+      'https://images.tokopedia.net/img/cache/700/aphluv/1997/1/1/65e5b170b2cd4346b1f578818af60639~.jpeg',
+    description:
+      'Karya klasik HMNS dengan kesan segar, tenang, dan maskulin modern. Diawali citrus dan rumput segar, berkembang menjadi aroma green tea yang jernih, lalu berlabuh pada cedarwood serta vetiver.',
+    product_notes: [
+      { id: 401, note_layer: 'top', fragrance_note: { name: 'Citrus' } },
+      { id: 402, note_layer: 'top', fragrance_note: { name: 'Grass' } },
+      { id: 403, note_layer: 'middle', fragrance_note: { name: 'Green Tea' } },
+      { id: 404, note_layer: 'middle', fragrance_note: { name: 'Wood' } },
+      { id: 405, note_layer: 'base', fragrance_note: { name: 'Cedarwood' } },
+      { id: 406, note_layer: 'base', fragrance_note: { name: 'Vetiver' } },
+    ],
+  },
+  {
+    id: 5,
+    sku: 'SAF-540-005',
+    name: 'SAFF & CO. 540',
+    slug: 'saff-co-540',
+    brand: 'Saff & Co.',
+    origin: 'Lokal Indonesia',
+    category_slug: 'amber-sweet',
+    category: { name: 'Amber & Extrait', slug: 'amber-sweet' },
+    concentration: 'Extrait de Parfum',
+    volume_ml: 30,
+    price: 239000,
+    stock: 30,
+    scent_character: 'Saffron Woody Ambergris',
+    intensity: 'Strong',
+    gender_target: 'Unisex',
+    is_featured: true,
+    image_url:
+      'https://studio.femaledaily.com/_next/image?q=80&url=https%3A%2F%2Fmagento.femaledaily.com%2Fmedia%2Fcatalog%2Fproduct%2Fs%2Fa%2Fsaff_co_-_540_-_2.jpg&w=1200',
+    description:
+      'Extrait de Parfum berkarakter mewah dengan proyeksi tegas. Memadukan kehangatan saffron, kelembutan jasmine, resin amberwood, dan cedarwood yang meninggalkan jejak berkelas di malam hari.',
+    product_notes: [
+      { id: 501, note_layer: 'top', fragrance_note: { name: 'Saffron' } },
+      { id: 502, note_layer: 'top', fragrance_note: { name: 'Jasmine' } },
+      { id: 503, note_layer: 'middle', fragrance_note: { name: 'Amberwood' } },
+      { id: 504, note_layer: 'middle', fragrance_note: { name: 'Ambergris' } },
+      { id: 505, note_layer: 'base', fragrance_note: { name: 'Fir Resin' } },
+      { id: 506, note_layer: 'base', fragrance_note: { name: 'Cedar' } },
+    ],
+  },
+  {
+    id: 6,
+    sku: 'KHF-HMF-006',
+    name: 'KAHF HUMBLING FOREST',
+    slug: 'kahf-humbling-forest',
+    brand: 'Kahf',
+    origin: 'Lokal Indonesia',
+    category_slug: 'woody-aromatic',
+    category: { name: 'Woody & Aromatic', slug: 'woody-aromatic' },
+    concentration: 'Eau de Toilette',
+    volume_ml: 35,
+    price: 79000,
+    stock: 42,
+    scent_character: 'Cypress Rosemary Cedarwood',
+    intensity: 'Light',
+    gender_target: 'Masculine',
+    is_featured: true,
+    image_url:
+      'https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-183768232/kahf_kahf-humbling-forest-eau-de-toilette-35-ml-_full01.webp',
+    description:
+      'Menghadirkan nuansa sejuk hutan tropis yang menenangkan. Kesegaran cypress dan rosemary berpadu bersih dengan cedarwood, guaiac wood, serta sedikit kehangatan musk untuk penggunaan harian.',
+    product_notes: [
+      { id: 601, note_layer: 'top', fragrance_note: { name: 'Cypress' } },
+      { id: 602, note_layer: 'top', fragrance_note: { name: 'Rosemary' } },
+      { id: 603, note_layer: 'top', fragrance_note: { name: 'Grapefruit' } },
+      { id: 604, note_layer: 'middle', fragrance_note: { name: 'Cedarwood' } },
+      { id: 605, note_layer: 'middle', fragrance_note: { name: 'Guaiac Wood' } },
+      { id: 606, note_layer: 'base', fragrance_note: { name: 'Sandalwood' } },
+      { id: 607, note_layer: 'base', fragrance_note: { name: 'Musk' } },
+    ],
+  },
+  {
+    id: 7,
+    sku: 'KHF-INV-007',
+    name: 'KAHF INVIGORATING WATERFALL',
+    slug: 'kahf-invigorating-waterfall',
+    brand: 'Kahf',
+    origin: 'Lokal Indonesia',
+    category_slug: 'fresh-citrus',
+    category: { name: 'Fresh & Citrus', slug: 'fresh-citrus' },
+    concentration: 'Eau de Parfum',
+    volume_ml: 100,
+    price: 185000,
+    stock: 36,
+    scent_character: 'Aquatic Citrus Fresh Woods',
+    intensity: 'Moderate',
+    gender_target: 'Masculine',
+    is_featured: false,
+    image_url:
+      'https://down-id.img.susercontent.com/file/id-11134207-81ztd-msnw0vocii2s9a',
+    fallback_image_url:
+      'https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/46b999010dc54046a1afbee81a01b67e~tplv-aphluv4xwc-resize-jpeg:700:0.jpeg',
+    description:
+      'Aroma akuatik segar yang membangkitkan energi sepanjang hari. Menggabungkan nuansa air sejuk, mandarin, dan lemon dengan cedarwood serta musk bersih yang ringan dan tahan lama.',
+    product_notes: [
+      { id: 701, note_layer: 'top', fragrance_note: { name: 'Marine Accord' } },
+      { id: 702, note_layer: 'top', fragrance_note: { name: 'Lemon' } },
+      { id: 703, note_layer: 'middle', fragrance_note: { name: 'Violet' } },
+      { id: 704, note_layer: 'middle', fragrance_note: { name: 'Geranium' } },
+      { id: 705, note_layer: 'base', fragrance_note: { name: 'Cedarwood' } },
+      { id: 706, note_layer: 'base', fragrance_note: { name: 'Musk' } },
+    ],
+  },
+];
+
+export function getProductBySlug(slug) {
+  return PRODUCTS.find((p) => p.slug === slug || String(p.id) === String(slug)) || null;
+}
+
+export function getRelatedProducts(product, limit = 4) {
+  if (!product) return PRODUCTS.slice(0, limit);
+  const sameBrandOrCat = PRODUCTS.filter(
+    (p) =>
+      p.id !== product.id &&
+      (p.brand === product.brand || p.category_slug === product.category_slug)
+  );
+  const rest = PRODUCTS.filter(
+    (p) => p.id !== product.id && !sameBrandOrCat.some((x) => x.id === p.id)
+  );
+  return [...sameBrandOrCat, ...rest].slice(0, limit);
+}

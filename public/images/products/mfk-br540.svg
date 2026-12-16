@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 540" width="500" height="540">
+  <defs>
+    <radialGradient id="bg_g13" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#2B1114"/>
+      <stop offset="100%" stop-color="#160709"/>
+    </radialGradient>
+    <linearGradient id="glass_g13" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="liq_g13" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9E2A2B"/>
+      <stop offset="100%" stop-color="#5E1315"/>
+    </linearGradient>
+    <linearGradient id="cap_g13" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0BE79" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FFF4D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E0BE79" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="540" fill="url(#bg_g13)"/>
+  <rect x="16" y="16" width="468" height="508" fill="none" stroke="#E0BE79" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="250" cy="448" rx="120" ry="14" fill="#000000" opacity="0.32"/>
+  
+      <!-- Sculpted Cap & Atomizer Collar -->
+      <rect x="212" y="76" width="76" height="58" rx="4" fill="url(#cap_g13)" stroke="#E0BE79" stroke-width="1.2"/>
+      <rect x="228" y="134" width="44" height="24" fill="url(#cap_g13)"/>
+      <line x1="228" y1="146" x2="272" y2="146" stroke="#000" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Thick Crystal Base Glass -->
+      <rect x="145" y="158" width="210" height="284" rx="12" fill="url(#glass_g13)" stroke="#E0BE79" stroke-width="2" stroke-opacity="0.75"/>
+      <!-- Liquid Level -->
+      <rect x="153" y="205" width="194" height="214" rx="4" fill="url(#liq_g13)" opacity="0.9"/>
+      <!-- Glass Reflection Streaks -->
+      <rect x="159" y="172" width="8" height="246" rx="4" fill="#FFFFFF" opacity="0.18"/>
+      <rect x="337" y="180" width="4" height="232" rx="2" fill="#FFFFFF" opacity="0.13"/>
+      <!-- Thick Bottom Glass Rim -->
+      <rect x="153" y="418" width="194" height="16" rx="4" fill="#FFFFFF" opacity="0.15"/>
+      <!-- Center Label -->
+      <rect x="163" y="222" width="174" height="148" rx="2" fill="#FAF6EE" stroke="#E0BE79" stroke-width="1.2"/>
+      <text x="250" y="262" text-anchor="middle" font-family="Georgia,serif" font-size="11.5" letter-spacing="3.5" fill="#E0BE79">MAISON F. KURKDJIAN</text>
+      <line x1="202" y1="276" x2="298" y2="276" stroke="#E0BE79" stroke-width="0.8"/>
+      <text x="250" y="304" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" letter-spacing="1.2" fill="#171614">BACCARAT ROUGE 540</text>
+      <text x="250" y="336" text-anchor="middle" font-family="sans-serif" font-size="7.5" letter-spacing="1.8" fill="#6E675F">EAU DE PARFUM · 70 ML</text>
+    
+  <text x="250" y="496" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="4" fill="#C8C0B4" opacity="0.75">CURATED ATELIER COLLECTION</text>
+</svg>

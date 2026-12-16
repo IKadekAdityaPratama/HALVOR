@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 540" width="500" height="540">
+  <defs>
+    <radialGradient id="bg_g21" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#E9ECE4"/>
+      <stop offset="100%" stop-color="#D4DACB"/>
+    </radialGradient>
+    <linearGradient id="glass_g21" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="liq_g21" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8CE9C"/>
+      <stop offset="100%" stop-color="#939B62"/>
+    </linearGradient>
+    <linearGradient id="cap_g21" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F231B" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FFF4D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1F231B" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="540" fill="url(#bg_g21)"/>
+  <rect x="16" y="16" width="468" height="508" fill="none" stroke="#1F231B" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="250" cy="448" rx="120" ry="14" fill="#000000" opacity="0.32"/>
+  
+      <!-- Dropper Pipette Cap -->
+      <rect x="228" y="64" width="44" height="46" rx="20" fill="#171614" stroke="#1F231B" stroke-width="1.5"/>
+      <rect x="212" y="106" width="76" height="28" rx="4" fill="url(#cap_g21)" stroke="#1F231B" stroke-width="1"/>
+      <line x1="218" y1="114" x2="282" y2="114" stroke="#000" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="218" y1="122" x2="282" y2="122" stroke="#000" stroke-opacity="0.25" stroke-width="1"/>
+      <!-- Amber/Glass Dropper Body -->
+      <path d="M178 175 Q178 140 250 140 Q322 140 322 175 L322 418 Q322 442 298 442 L202 442 Q178 442 178 418 Z"
+            fill="url(#glass_g21)" stroke="#1F231B" stroke-width="2" stroke-opacity="0.7"/>
+      <!-- Liquid Fill -->
+      <path d="M184 220 L316 220 L316 416 Q316 435 296 435 L204 435 Q184 435 184 416 Z"
+            fill="url(#liq_g21)" opacity="0.92"/>
+      <!-- Specular Glass Highlights -->
+      <path d="M193 175 L193 420" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+      <path d="M306 185 L306 410" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.16"/>
+      <!-- Label -->
+      <rect x="195" y="238" width="110" height="145" rx="2" fill="#171614" stroke="#1F231B" stroke-width="1.2"/>
+      <text x="250" y="272" text-anchor="middle" font-family="Georgia,serif" font-size="11.5" letter-spacing="3.5" fill="#1F231B">TAKASAGO</text>
+      <line x1="218" y1="284" x2="282" y2="284" stroke="#1F231B" stroke-width="0.7"/>
+      <text x="250" y="310" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" letter-spacing="1" fill="#FAF6EE">YUZU & WHITE TEA</text>
+      <text x="250" y="346" text-anchor="middle" font-family="sans-serif" font-size="7" letter-spacing="1.6" fill="#C6A464">PURE ESSENCE OIL · 15 ML</text>
+    
+  <text x="250" y="496" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="4" fill="#5C554E" opacity="0.75">CURATED ATELIER COLLECTION</text>
+</svg>

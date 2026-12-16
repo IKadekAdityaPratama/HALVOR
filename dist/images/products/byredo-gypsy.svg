@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 540" width="500" height="540">
+  <defs>
+    <radialGradient id="bg_g12" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#F1EEE9"/>
+      <stop offset="100%" stop-color="#DFDAD2"/>
+    </radialGradient>
+    <linearGradient id="glass_g12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="liq_g12" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2DBC8"/>
+      <stop offset="100%" stop-color="#B8AE94"/>
+    </linearGradient>
+    <linearGradient id="cap_g12" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141414" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FFF4D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#141414" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="540" fill="url(#bg_g12)"/>
+  <rect x="16" y="16" width="468" height="508" fill="none" stroke="#141414" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Studio Pedestal Shadow -->
+  <ellipse cx="250" cy="448" rx="120" ry="14" fill="#000000" opacity="0.32"/>
+  
+      <!-- Metallic Cap -->
+      <rect x="218" y="82" width="64" height="58" rx="30" fill="url(#cap_g12)" stroke="#141414" stroke-width="1.2"/>
+      <rect x="228" y="136" width="44" height="22" fill="url(#cap_g12)"/>
+      <!-- Rounded Luxury Flacon -->
+      <ellipse cx="250" cy="300" rx="108" ry="122" fill="url(#glass_g12)" stroke="#141414" stroke-width="2" stroke-opacity="0.75"/>
+      <clipPath id="clip_g12"><ellipse cx="250" cy="300" rx="102" ry="116"/></clipPath>
+      <rect x="130" y="228" width="240" height="220" fill="url(#liq_g12)" clip-path="url(#clip_g12)" opacity="0.88"/>
+      <!-- Specular Arc -->
+      <path d="M168 238 Q154 300 172 365" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+      <!-- Label -->
+      <rect x="172" y="246" width="156" height="114" rx="2" fill="#171614" stroke="#141414" stroke-width="1.2"/>
+      <text x="250" y="276" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="3.5" fill="#141414">BYREDO</text>
+      <line x1="205" y1="288" x2="295" y2="288" stroke="#141414" stroke-width="0.7"/>
+      <text x="250" y="313" text-anchor="middle" font-family="Georgia,serif" font-size="11" letter-spacing="1.2" fill="#FAF6EE">GYPSY WATER</text>
+      <text x="250" y="338" text-anchor="middle" font-family="sans-serif" font-size="7.5" letter-spacing="1.8" fill="#C6A464">EAU DE PARFUM · 50 ML</text>
+    
+  <text x="250" y="496" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="4" fill="#5C554E" opacity="0.75">CURATED ATELIER COLLECTION</text>
+</svg>
